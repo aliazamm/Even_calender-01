@@ -1,4 +1,4 @@
-package com.manikganj.sangbadchitra
+package com.manikganj.eventcalender
 
 import android.annotation.SuppressLint
 import android.app.DownloadManager
@@ -39,7 +39,7 @@ class MainActivity : AppCompatActivity() {
     private var fileChooserCallback: android.webkit.ValueCallback<Array<Uri>>? = null
 
     private val startUrl =
-        "https://script.google.com/macros/s/AKfycbzWYD0eJupPyP5xRQigjb-EflORgAYvxICBlQZqwvrJDI_EQ7WNUBNMa_NW5dPeGkcX/exec"
+        "https://script.google.com/macros/s/AKfycbx10qxP0XUh3Yke0J2pU2mmDeHxSpeC4UbhluBQv6OJeOeeDXTZDrGEjOkrD_QzdhDq/exec"
 
     // Google Apps Script may redirect to script.googleusercontent.com.
     private val internalHosts = setOf(
