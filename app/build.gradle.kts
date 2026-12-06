@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.manikganj.sangbadchitra"
+    namespace = "com.manikganj.eventcalender"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.manikganj.sangbadchitra"
+        applicationId = "com.manikganj.eventcalender"
         minSdk = 23
         targetSdk = 35
         versionCode = 1
